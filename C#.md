@@ -1,4 +1,4 @@
-# Hvad lærte jeg på H1
+# Hvad jeg lærte i C# faget
 
 1. Brug af get set og hvordan man bruger det.
 2. Gen opfriskning af C#
