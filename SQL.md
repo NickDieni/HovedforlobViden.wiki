@@ -1,5 +1,6 @@
 # Hvad jeg lærte i SQL faget
 
+ER Diagram til BBBNick464c/Vaskeri database
 ![ERDVaskeri](https://user-images.githubusercontent.com/111486419/234253848-bc3d2d23-2ac9-4f56-a06d-62db2072e02e.png)
 
 
