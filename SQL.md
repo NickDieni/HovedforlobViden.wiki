@@ -2,7 +2,7 @@ Jeg lærte omkring hvordan man brugte SQL sproget og værktøjek (SSMS). Det var
 
 # ERD
 
-ER Diagram til BBBNick464c/Vaskeri database
+Hvad er et ERD, et ERD eller E/R Diagram er et diagram der fremviser hvordan en database vil se ud I UML form
 ![ERDVaskeri](https://user-images.githubusercontent.com/111486419/234253848-bc3d2d23-2ac9-4f56-a06d-62db2072e02e.png)
 
 # Hvad jeg lærte i SQL faget
