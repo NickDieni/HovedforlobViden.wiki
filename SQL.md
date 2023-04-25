@@ -1,9 +1,9 @@
-# Hvad jeg lærte i SQL faget
+# ERD
 
 ER Diagram til BBBNick464c/Vaskeri database
 ![ERDVaskeri](https://user-images.githubusercontent.com/111486419/234253848-bc3d2d23-2ac9-4f56-a06d-62db2072e02e.png)
 
-
+# Hvad jeg lærte i SQL faget
 Jeg lærte omkring hvordan man brugte SQL sproget og værktøjek (SSMS). Det var ting så som hvordan man oprettede en database, insert, select, delete og update. 
 
 Primary key eller primærnøgle bruges til at identificere noget i en tabel, sådan hvis 2 ting hedder det samme så bliver der ikke forvirring på dem får vær af dem et ID vær
