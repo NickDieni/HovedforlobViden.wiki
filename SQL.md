@@ -11,12 +11,6 @@ Primary key eller primærnøgle bruges til at identificere noget i en tabel, så
 
 Foreign key eller fremmednøgle er en column som henviser til en anden tabel hvor som den tidligere foreign key er en primary key
 
-Inner join: Man vælger nogen ting som skal blive valgt, og de ting vil blive fremvist I et tabel
-
-Outer join: De ting man ikke vælger i et join bliver vist frem, kort sagt det er det omvendte af inner join resultatet 
-
-Transtaction: Bruger man hvis man vil gerne gøre noget men man er ikke sikker, så man kan starte med at lave en "[BEGIN TRANSACTION](https://github.com/NickDieni/H1-Viden/blob/dbf127edb848d024ea30f4737d0b882e962f08a4/BBBNick464c.sql#L80)" og skrive ind en UPDATE eller INSERT og hvis man executer then så vil den ændre på tabel men ikke fuldkommen, det er først når man skriver "[COMMIT TRANSACTION](https://github.com/NickDieni/H1-Viden/blob/dbf127edb848d024ea30f4737d0b882e962f08a4/BBBNick464c.sql#L82)"
-
 ### Exempler på nogen kommandoer:
 GO: Man bruger 2 GO for at signalere hvad for nogen kommandoer der skal starte. 
 
@@ -25,3 +19,9 @@ USE: Man bruger USE til at vælge en database.
 CREATE: Man kan bruge CREATE til mange ting, såsom til at lave en database "CREATE DATABASE Navn"
 
 Her er et exempel på noget vi har lavet på H1 med SQL [klik her](https://github.com/NickDieni/H1-Viden/blob/main/BBBNick464c.sql)
+
+Inner join: Man vælger nogen ting som skal blive valgt, og de ting vil blive fremvist I et tabel
+
+Outer join: De ting man ikke vælger i et join bliver vist frem, kort sagt det er det omvendte af inner join resultatet 
+
+Transtaction: Bruger man hvis man vil gerne gøre noget men man er ikke sikker, så man kan starte med at lave en "[BEGIN TRANSACTION](https://github.com/NickDieni/H1-Viden/blob/dbf127edb848d024ea30f4737d0b882e962f08a4/BBBNick464c.sql#L80)" og skrive ind en UPDATE eller INSERT og hvis man executer then så vil den ændre på tabel men ikke fuldkommen, det er først når man skriver "[COMMIT TRANSACTION](https://github.com/NickDieni/H1-Viden/blob/dbf127edb848d024ea30f4737d0b882e962f08a4/BBBNick464c.sql#L82)"
