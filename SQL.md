@@ -6,6 +6,7 @@ Primary key eller primærnøgle bruges til at identificere noget i en tabel, så
 
 Foreign key eller fremmednøgle er en column som henviser til en anden tabel hvor som den tidligere foreign key er en primary key
 
+## Exempler på nogen kommandoer:
 GO: Man bruger 2 GO for at signalere hvad for nogen kommandoer der skal starte. 
 
 USE: Man bruger USE til at vælge en database.
