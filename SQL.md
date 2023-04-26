@@ -32,4 +32,4 @@ Outer join: De ting man ikke vælger i et join bliver vist frem, kort sagt det e
 ![Joins](https://user-images.githubusercontent.com/111486419/234275074-39866f49-5399-4c65-b2ea-f283ac75983a.png)
 
 
-Her er et exempel på noget vi har lavet på H1 med SQL [klik her](https://github.com/NickDieni/H1-Viden/blob/main/BBBNick464c.sql)
+Her er et eksempel på noget vi har lavet på H1 med SQL [klik her](https://github.com/NickDieni/H1-Viden/blob/main/BBBNick464c.sql)
