@@ -47,9 +47,27 @@ HTML-bruger også noget, som kaldes semantik. Semantik betyder, at HTML bruger f
 
 ## Lærlingen kan anvende lister, links, billeder samt tabeller.
 ### Lister
-Man kan sætte lister op på en hjemmeside, sådan at det står i rækkefølge, og man kan ændre sådan det er tal eksempel 1, 2, 3.. osv. Eller bruge prikker til at vise punkterne 
-### Links
+Man kan sætte lister op på en hjemmeside, sådan at det står i rækkefølge eller ikke i rækkefølge. Der er forskellige type lister her er nogen eksempler den første er en liste der ikke står i rækkefølge, og den anden står i rækkefølge
+```html
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+```
 
+```html
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
+```
+
+```html
+```
+
+### Links
 Links bruges til at linke fra en side til en anden side på internettet. Når du klikker på et link, åbner du en ny side med mere information. Du kan lave et link ved at bruge "a"-tagget i HTML og angive, hvor linket skal føre hen.
 ### Billeder
 
