@@ -38,9 +38,11 @@ CSS selectors kan hjælpe dig med at ændre udseendet af en hjemmeside. Du kan b
 
 ## Lærlingen kan anvende CSS styling til tekst, links og tables m.m.
 Der er mange ting man kan gør med CSS styling når det kommer til tekst og andre ligende ting, jeg brugte CSS styling meget inde på mine opgaver som kan ses [her](https://github.com/NickDieni/HovedforlobViden/tree/main/Clientside)
+
 ## Lærlingen kan anvende Box modellen.
+Box modellen er en måde at tænke på, når du designer en hjemmeside. Du kan forestille dig, at alle elementer på din hjemmeside er i deres egen lille kasse, som kan have en kant og fyldt med indhold.
 
 ## Lærlingen kan udvilke responsive websider, evt. ved hjælp af et CSS/JAVASCRIPT framework.
-
+Man kan gå [her](https://github.com/NickDieni/HovedforlobViden/tree/main/Clientside) ind og se at jeg godt kan udvilke responsive websier 
 # Eksempler
 3 ekempler på nogen hjemmesider fra H1 [klik her](https://github.com/NickDieni/HovedforlobViden/tree/main/Clientside)
