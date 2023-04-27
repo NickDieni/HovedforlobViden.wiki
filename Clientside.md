@@ -65,23 +65,56 @@ Man kan sætte lister op på en hjemmeside, sådan at det står i rækkefølge e
 ```
 
 ```html
+<dl>
+  <dt>Coffee</dt>
+  <dd>- black hot drink</dd>
+  <dt>Milk</dt>
+  <dd>- white cold drink</dd>
+</dl>
 ```
-
 ### Links
 Links bruges til at linke fra en side til en anden side på internettet. Når du klikker på et link, åbner du en ny side med mere information. Du kan lave et link ved at bruge "a"-tagget i HTML og angive, hvor linket skal føre hen.
+```html
+<a href="https://www.google.com/">Besøg google</a>
+```
 ### Billeder
-
 Billeder kan bruges til at gøre ens hjemmeside mere interresant. Man kan bruge "img"-tagget i HTML og angive, hvor billedet er placeret på din computer eller på internettet.
+
+```html
+<img src="img_chania.jpg" alt="Flowers in Chania">
+```
 ### Tabeller
-
 Tabeller bruges til at vise information i en struktureret måde med rækker og kolonner. Du kan lave en tabel ved at bruge "table"-tagget i HTML og derefter tilføje rækker og kolonner ved hjælp af "tr"- og "td"-taggene.
-
-
+```html
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table>
+```
 
 ## Lærlingen kan anvende HTML formularer.
 En HTML-formular er en måde, hvorpå du kan indsamle information fra dine besøgende på din hjemmeside. Formularer består normalt af forskellige typer af felter, som brugeren kan udfylde og sende tilbage til dig.
-
-
+```html
+<form>
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname">
+</form>
+```
 ## Lærlingen kan anvende CSS selectors.
 CSS selectors kan hjælpe dig med at ændre udseendet af en hjemmeside. Du kan bruge forskellige selectors til at vælge bestemte dele af hjemmesiden, som du vil ændre.
 
