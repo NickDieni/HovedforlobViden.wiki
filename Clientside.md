@@ -3,8 +3,6 @@ I dette fag handelet det meget om at sætte hjemmesider op med CSS og HTML
 # Hvordan håndteret jeg opgaverne
 Jeg brugte meget et værktøj der hedder [CSS Grid Generator](https://cssgrid-generator.netlify.app/) som er et værktøj hvor at man kan lave nemt css grid some skal bruges til at sætte hjemme sider op.
 
-***
-
 # Målepinde
 ## Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.
 ### Client-Server modellen 
@@ -37,8 +35,9 @@ Tabeller bruges til at vise information i en struktureret måde med rækker og k
 En HTML-formular er en måde, hvorpå du kan indsamle information fra dine besøgende på din hjemmeside. Formularer består normalt af forskellige typer af felter, som brugeren kan udfylde og sende tilbage til dig.
 ## Lærlingen kan anvende CSS selectors.
 CSS selectors kan hjælpe dig med at ændre udseendet af en hjemmeside. Du kan bruge forskellige selectors til at vælge bestemte dele af hjemmesiden, som du vil ændre.
-## Lærlingen kan anvende CSS styling til tekst, liks og tables m.m.
 
+## Lærlingen kan anvende CSS styling til tekst, links og tables m.m.
+Der er mange ting man kan gør med CSS styling når det kommer til tekst og andre ligende ting, jeg brugte CSS styling meget inde på mine opgaver som kan ses [her](https://github.com/NickDieni/HovedforlobViden/tree/main/Clientside)
 ## Lærlingen kan anvende Box modellen.
 
 ## Lærlingen kan udvilke responsive websider, evt. ved hjælp af et CSS/JAVASCRIPT framework.
