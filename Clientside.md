@@ -32,7 +32,7 @@ Billeder kan bruges til at gøre ens hjemmeside mere interresant. Man kan bruge 
 ### Tabeller
 Tabeller bruges til at vise information i en struktureret måde med rækker og kolonner. Du kan lave en tabel ved at bruge "table"-tagget i HTML og derefter tilføje rækker og kolonner ved hjælp af "tr"- og "td"-taggene.
 ## Lærlingen kan anvende HTML formularer.
-
+En HTML-formular er en måde, hvorpå du kan indsamle information fra dine besøgende på din hjemmeside. Formularer består normalt af forskellige typer af felter, som brugeren kan udfylde og sende tilbage til dig.
 ## Lærlingen kan anvende CSS selectors.
 
 ## Lærlingen kan anvende CSS styling til tekst, liks og tables m.m.
