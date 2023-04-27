@@ -18,7 +18,23 @@ HTML har en grundlæggende struktur, som består af forskellige dele. Den først
 Efter headeren kommer body'en, som er den del af hjemmesiden, som vises på skærmen. I body'en kan du tilføje tekst, billeder, videoer og andre ting, som du vil have vist på din hjemmeside.
 
 Til sidst er der footer den kan indeholde forskellige ting, afhængigt af hjemmesidens formål. Det kan være information om ejeren af hjemmesiden, kontaktinformation, copyright information eller links til andre relevante sider.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<footer>
 
+</footer>
+</html>
+```
 ### HTML semantik
 HTML-bruger også noget, som kaldes semantik. Semantik betyder, at HTML bruger forskellige tags (som er de ting, der omgiver indholdet på din hjemmeside) til at give mening og betydning til indholdet på din hjemmeside.
 
