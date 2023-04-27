@@ -23,7 +23,14 @@ Til sidst er der footer den kan indeholde forskellige ting, afhængigt af hjemme
 HTML-bruger også noget, som kaldes semantik. Semantik betyder, at HTML bruger forskellige tags (som er de ting, der omgiver indholdet på din hjemmeside) til at give mening og betydning til indholdet på din hjemmeside.
 
 ## Lærlingen kan anvende lister, links, billeder samt tabeller.
-
+### Lister
+Man kan sætte lister op på en hjemmeside, sådan at det står i rækkefølge, og man kan ændre sådan det er tal eksempel 1, 2, 3.. osv. Eller bruge prikker til at vise punkterne 
+### Links
+Links bruges til at linke fra en side til en anden side på internettet. Når du klikker på et link, åbner du en ny side med mere information. Du kan lave et link ved at bruge "a"-tagget i HTML og angive, hvor linket skal føre hen.
+### Billeder
+Billeder kan bruges til at gøre ens hjemmeside mere interresant. Man kan bruge "img"-tagget i HTML og angive, hvor billedet er placeret på din computer eller på internettet.
+### Tabeller
+Tabeller bruges til at vise information i en struktureret måde med rækker og kolonner. Du kan lave en tabel ved at bruge "table"-tagget i HTML og derefter tilføje rækker og kolonner ved hjælp af "tr"- og "td"-taggene.
 ## Lærlingen kan anvende HTML formularer.
 
 ## Lærlingen kan anvende CSS selectors.
