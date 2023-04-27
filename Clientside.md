@@ -34,7 +34,7 @@ Tabeller bruges til at vise information i en struktureret måde med rækker og k
 ## Lærlingen kan anvende HTML formularer.
 En HTML-formular er en måde, hvorpå du kan indsamle information fra dine besøgende på din hjemmeside. Formularer består normalt af forskellige typer af felter, som brugeren kan udfylde og sende tilbage til dig.
 ## Lærlingen kan anvende CSS selectors.
-
+CSS selectors kan hjælpe dig med at ændre udseendet af en hjemmeside. Du kan bruge forskellige selectors til at vælge bestemte dele af hjemmesiden, som du vil ændre.
 ## Lærlingen kan anvende CSS styling til tekst, liks og tables m.m.
 
 ## Lærlingen kan anvende Box modellen.
