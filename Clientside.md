@@ -126,6 +126,7 @@ Der er mange ting man kan gør med CSS styling når det kommer til tekst og andr
 ## Lærlingen kan anvende Box modellen.
 Box modellen er en måde at tænke på, når du designer en hjemmeside. Du kan forestille dig, at alle elementer på din hjemmeside er i deres egen lille kasse, som kan have en kant og fyldt med indhold.
 
+![CSS-Box-Model (2)](https://user-images.githubusercontent.com/111486419/235071929-4d1e55b7-1f98-4c13-b3df-8bee3dfc55e2.png)
 
 ## Lærlingen kan udvilke responsive websider, evt. ved hjælp af et CSS/JAVASCRIPT framework.
 Man kan gå [her](https://github.com/NickDieni/HovedforlobViden/tree/main/Clientside) ind og se at jeg godt kan udvilke responsive websier 
