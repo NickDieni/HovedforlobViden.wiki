@@ -6,10 +6,10 @@ Ja det kan jeg godt, et eksempel kan blive set her [hangman C#](https://github.c
 Inde på den samme hangman spil som jeg har lavet, kan der blive set at jeg bruger forskellige datatyper til at lave spillet.
 
 ## Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
+Vi arrays til at opbevare data, som tal, tekst eller andre former for information. Og en enkelt-dimensionel array er som en kasse med kun én række af rum. Så vi kan kun opbevare ting i én retning.
 ### Enkelt array
-
-
 ```csharp
+int[] myArray = new int[5];
 ```
 ### Multidimensionelle array
 
