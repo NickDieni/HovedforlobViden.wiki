@@ -12,6 +12,7 @@ Vi arrays til at opbevare data, som tal, tekst eller andre former for informatio
 int[] myArray = new int[5];
 ```
 ### Multidimensionelle array
+I programmering bruger vi multidimensionelle arrays til at opbevare data i rækker og kolonner.
 ```csharp
 int[,] myArray = new int[3,2];
 ```
