@@ -3,7 +3,16 @@
 Ja det kan jeg godt, et eksempel kan blive set her [hangman C#](https://github.com/NickDieni/Hangman).
 
 ## Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
+Inde på den samme hangman spil som jeg har lavet, kan der blive set at jeg bruger forskellige datatyper til at lave spillet.
+
 ## Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
+### Enkelt array
+
+
+```csharp
+```
+### Multidimensionelle array
+
 ## Eleven kan erklære og anvende simple metoder.
 ## Eleven kan diagrammere sit arbejde.  
 ## Eleven kan benytte forskellige kontrolstrukturer.  
