@@ -49,7 +49,13 @@ const double pi = 3.14159;
 ## Eleven kan redegøre for brugen af kodekommentar.
 Man skal bruge kodekommentar som man laver sådan her //. Når man bruger kodekommentar er det tit til at dokumentere hvad for nogen ting man har lavet og sådan andre kan også læse det uden at være i tvivl omkring hvad programmet gør. 
  
+
 ## Eleven kan versionsstyre sit arbejde.  
+Jeg bruger github til at versionsstyre, man kan se hvad for nogen ting man har tidligere har lavet og se forskellen på de forskellige versioner.
+
+
 ## Eleven kan benytte et debugging-værktøj.  
+Det kan jeg godt benytte, jeg har også integreret det i mit program [her](https://github.com/NickDieni/3CasesDone)
+
 ## Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
 ## Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
