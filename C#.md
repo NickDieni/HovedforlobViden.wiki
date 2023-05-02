@@ -12,7 +12,9 @@ Vi arrays til at opbevare data, som tal, tekst eller andre former for informatio
 int[] myArray = new int[5];
 ```
 ### Multidimensionelle array
-
+```csharp
+int[,] myArray = new int[3,2];
+```
 ## Eleven kan erklære og anvende simple metoder.
 ## Eleven kan diagrammere sit arbejde.  
 ## Eleven kan benytte forskellige kontrolstrukturer.  
