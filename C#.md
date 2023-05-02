@@ -17,8 +17,8 @@ I programmering bruger vi multidimensionelle arrays til at opbevare data i rækk
 int[,] myArray = new int[3,2];
 ```
 ## Eleven kan erklære og anvende simple metoder.
-Ja det kan jeg godt, det kan blive set her [hangman](https://github.com/NickDieni/Hangman/blob/f48b9d94de232c381d662b890b13452c15e629ca/Hangman/Program.cs#L24)
-## Eleven kan diagrammere sit arbejde.  
+Ja det kan jeg godt, det kan blive set her [hangman C#](https://github.com/NickDieni/Hangman/blob/f48b9d94de232c381d662b890b13452c15e629ca/Hangman/Program.cs#L24).
+## Eleven kan diagrammere sit arbejde. 
 ## Eleven kan benytte forskellige kontrolstrukturer.  
 ## Eleven kan erklære og bruge variable samt konstanter.
 ## Eleven kan redegøre for brugen af kodekommentar.  
