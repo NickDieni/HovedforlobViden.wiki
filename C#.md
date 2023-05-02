@@ -2,8 +2,10 @@
 ## Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
 Ja det kan jeg godt, et eksempel kan blive set her [hangman C#](https://github.com/NickDieni/Hangman).
 
+
 ## Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
 Inde på den samme hangman spil som jeg har lavet, kan der blive set at jeg bruger forskellige datatyper til at lave spillet.
+
 
 ## Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
 ### Enkelt array
@@ -16,12 +18,37 @@ I programmering bruger vi multidimensionelle arrays til at opbevare data i rækk
 ```csharp
 int[,] myArray = new int[3,2];
 ```
+
+
 ## Eleven kan erklære og anvende simple metoder.
 Ja det kan jeg godt, det kan blive set her [hangman C#](https://github.com/NickDieni/Hangman/blob/f48b9d94de232c381d662b890b13452c15e629ca/Hangman/Program.cs#L24).
+
+
 ## Eleven kan diagrammere sit arbejde. 
+Det kan jeg godt og man kan gøre det med UML som kan ses her
+
+![C#uml](https://user-images.githubusercontent.com/111486419/235634387-4ecca31a-c496-47ae-90e1-d8605e16f623.png)
+
 ## Eleven kan benytte forskellige kontrolstrukturer.  
+Kontrolstrukturer giver programmøren mulighed for at kontrollere, hvordan programmet fungerer baseret på visse betingelser eller gentage handlinger flere gange. Eksempel kunne være et switch statement.
+
+
 ## Eleven kan erklære og bruge variable samt konstanter.
-## Eleven kan redegøre for brugen af kodekommentar.  
+### Variable.
+En variable er et datatype som skal erklæres og kan blive ændret flere gange. Eksempel her under.
+```csharp
+int y = 10;
+```
+
+### Konstanter.
+En konstant er osse en form for datatype men når den bliver erklæret kan den ikke blive ændret. Eksempel her under.
+```csharp
+const double pi = 3.14159;
+```
+
+## Eleven kan redegøre for brugen af kodekommentar.
+Man skal bruge kodekommentar som man laver sådan her //. Når man bruger kodekommentar er det tit til at dokumentere hvad for nogen ting man har lavet og sådan andre kan også læse det uden at være i tvivl omkring hvad programmet gør. 
+ 
 ## Eleven kan versionsstyre sit arbejde.  
 ## Eleven kan benytte et debugging-værktøj.  
 ## Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
