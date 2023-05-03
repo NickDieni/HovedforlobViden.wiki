@@ -61,4 +61,9 @@ Det kan jeg godt benytte, jeg har også integreret det i mit program [her](https
 ## Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
 Ja det kan blive set [her](https://github.com/NickDieni/3CasesDone)
 
+
 ## Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
+### Returværdi
+Her er en metode hvor at der er en returværdi [her](https://github.com/NickDieni/Hangman/blob/f48b9d94de232c381d662b890b13452c15e629ca/Hangman/Program.cs#L69)
+### Parametre
+Her er en metode hvor at der er en parametre [her](https://github.com/NickDieni/Hangman/blob/f48b9d94de232c381d662b890b13452c15e629ca/Hangman/Program.cs#LL24C7-L24C7)
