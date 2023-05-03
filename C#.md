@@ -57,5 +57,8 @@ Jeg bruger github til at versionsstyre, man kan se hvad for nogen ting man har t
 ## Eleven kan benytte et debugging-værktøj.  
 Det kan jeg godt benytte, jeg har også integreret det i mit program [her](https://github.com/NickDieni/3CasesDone)
 
+
 ## Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
+Ja det kan blive set [her](https://github.com/NickDieni/3CasesDone)
+
 ## Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
