@@ -9,3 +9,5 @@
 ### Computerteknologi [klik her](https://github.com/NickDieni/HovedforlobViden/wiki/Computerteknologi)
 
 ### Studieteknik [Klik her](https://github.com/NickDieni/HovedforlobViden/wiki/Studieteknik)
+
+### Netværk [Klik her](https://github.com/NickDieni/HovedforlobViden/wiki/Netv%C3%A6rk)
