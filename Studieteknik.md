@@ -1,1 +1,1 @@
-gg
+Gå her til [Studieteknik repository](https://github.com/NickDieni/Studieteknik/wiki) for at se præcis hvad jeg har lavet og har lært at lave i studieteknik faget
