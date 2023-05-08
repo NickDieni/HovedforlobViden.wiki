@@ -1,5 +1,7 @@
 C# [Klik her](https://github.com/NickDieni/H1-Viden/wiki/C%23)
 
+OOP [Klik her](https://github.com/NickDieni/HovedforlobViden/wiki/OOP)
+
 SQL [Klik her](https://github.com/NickDieni/H1-Viden/wiki/SQL)
 
 Client Side [Klik her](https://github.com/NickDieni/H1-Viden/wiki/Clientside)
