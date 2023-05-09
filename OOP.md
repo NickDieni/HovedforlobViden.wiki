@@ -1,6 +1,6 @@
 # Målepinde 
 ## Eleven har en grundlæggende viden omkring indhold og faser i objektorienteret analyse og design. 
-
+Ja det har jeg, det kan blive set [her](https://github.com/NickDieni/Studieteknik/wiki/Case-opgave), hvor at det bliver brugt både UML og OOAD
 
 ## Eleven kan analysere problemområdet, hvad der skal ændres og hvilke arbejdsgange, der berøres (ændres/fjernes/nye). 
 
