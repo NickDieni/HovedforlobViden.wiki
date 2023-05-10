@@ -16,8 +16,27 @@ Hvis man vil instantiere et nyt objekt skal man skrive dette
 test nytest = new test();
 ```
 
-
 ## Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
+Der findes forskellige typer af collections der vær har deres egen brug til noget.
+* Dictionary<TKey,TValue>
+* List<T>
+* Queue<T>
+* SortedList<TKey,TValue>
+* Stack<T>
+
+```C#
+var salmons = new List<string>();
+salmons.Add("chinook");
+salmons.Add("coho");
+salmons.Add("pink");
+salmons.Add("sockeye");
+
+foreach (var salmon in salmons)
+{
+    Console.Write(salmon + " ");
+}
+```
+
 
 
 ## Eleven kan anvende en given kodestandard.
