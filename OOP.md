@@ -1,6 +1,6 @@
 # Målepinde 
 ## Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.
-
+Ja det kan jeg godt gøre se eksempel [her](https://github.com/NickDieni/Galactia-Nick)
 
 ## Eleven har en grundlæggende viden om det valgte programmerinssprog/framework.
 
