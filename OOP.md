@@ -41,7 +41,24 @@ foreach (var salmon in salmons)
 Kodestandarder er nogen standarder til at gøre c# nemmer og mere forstårligt. Det kunne være den måde at man skal bruge stor bogstaver, eller access modifers. Man kan læse mere [her](https://blog.submain.com/coding-standards-c-developers-need/), hvor de fortæller godt omkring det.
 
 ## Eleven kan håndtere "expection handling".
+Her er et eksempel på hvordan man expection handling
+```C#
+        int[] numbers = { 1, 2, 3 };
+        int index = 4; // Accessing an out-of-range index
 
+        int value = numbers[index]; // Potential IndexOutOfRangeException
+
+        Console.WriteLine("Value: " + value); // This line will not be executed
+        }
+        catch (IndexOutOfRangeException)
+        {
+            Console.WriteLine("Error: Index is out of range!");
+        }
+        finally
+        {
+            Console.WriteLine("Finally block executed.");
+        }
+```
 
 ## Eleven kan redegøre for OOP konceptet såsom indkpsling. polymorfi og arv.
 
