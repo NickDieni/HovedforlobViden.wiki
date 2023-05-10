@@ -14,10 +14,13 @@
 ## Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
 
 
-##
+## Eleven kan anvende en given kodestandard.
 
 
-##
+## Eleven kan håndtere "expection handling".
+
+
+## Eleven kan redegøre for OOP konceptet såsom indkpsling. polymorfi og arv.
 
 
 ##
