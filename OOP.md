@@ -6,9 +6,14 @@ Ja det kan jeg godt gøre se eksempel [her](https://github.com/NickDieni/Galacti
 Ja
 
 ## Eleven kan definere og designe egne klasser.
-Igen det kan blive set i det øvrige eksempel
+Igen det kan blive set i det øvrige eksempel. Man laver nye klasser ved at gøre dette
+
+![Add class](https://github.com/NickDieni/HovedforlobViden/assets/111486419/2708a9a6-fdee-4c20-8ba8-edf1a3a860dd)
 
 ## Eleven kan erklære og instantiere objekter.
+Hvis man vil instantiere et nyt objekt skal man skrive dette
+```csharp
+```
 
 
 ## Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
