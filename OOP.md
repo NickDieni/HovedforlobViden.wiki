@@ -23,4 +23,13 @@
 ## Eleven kan redegøre for OOP konceptet såsom indkpsling. polymorfi og arv.
 
 
-##
+## Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+
+
+## Eleven kan implementere abstrakte klasser og metoder.
+
+
+## Eleven kan skelne mellem override og overload af metoder.
+
+
+## Eleven kan begrunde valget af "access modifers"/virkefelter.
