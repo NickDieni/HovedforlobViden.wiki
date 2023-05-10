@@ -3,10 +3,10 @@
 Ja det kan jeg godt gøre se eksempel [her](https://github.com/NickDieni/Galactia-Nick)
 
 ## Eleven har en grundlæggende viden om det valgte programmerinssprog/framework.
-
+Ja
 
 ## Eleven kan definere og designe egne klasser.
-
+Igen det kan blive set i det øvrige eksempel
 
 ## Eleven kan erklære og instantiere objekter.
 
