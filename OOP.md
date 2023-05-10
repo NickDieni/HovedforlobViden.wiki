@@ -12,7 +12,7 @@ Igen det kan blive set i det øvrige eksempel. Man laver nye klasser ved at gør
 
 ## Eleven kan erklære og instantiere objekter.
 Hvis man vil instantiere et nyt objekt skal man skrive dette
-```csharp
+```c#
 test nytest = new test();
 ```
 
