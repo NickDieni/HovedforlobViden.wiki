@@ -37,10 +37,8 @@ foreach (var salmon in salmons)
 }
 ```
 
-
-
 ## Eleven kan anvende en given kodestandard.
-
+Kodestandarder er nogen standarder til at gøre c# nemmer og mere forstårligt. Det kunne være den måde at man skal bruge stor bogstaver, eller access modifers. Man kan læse mere [her](https://blog.submain.com/coding-standards-c-developers-need/), hvor de fortæller godt omkring det.
 
 ## Eleven kan håndtere "expection handling".
 
