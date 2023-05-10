@@ -60,8 +60,14 @@ Her er et eksempel på hvordan man expection handling
         }
 ```
 
-## Eleven kan redegøre for OOP konceptet såsom indkpsling. polymorfi og arv.
+## Eleven kan redegøre for OOP konceptet såsom indkapsling. polymorfi og arv.
+### Indkapsling
 
+
+### Polymorfi 
+
+
+### Arv
 
 ## Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 
