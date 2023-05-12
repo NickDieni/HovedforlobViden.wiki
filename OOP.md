@@ -44,11 +44,11 @@ Kodestandarder er nogen standarder til at gøre c# nemmer og mere forstårligt. 
 Her er et eksempel på hvordan man expection handling
 ```C#
         int[] numbers = { 1, 2, 3 };
-        int index = 4; // Accessing an out-of-range index
+        int index = 4; // Tilgår en index ude fra rækkevidde
 
-        int value = numbers[index]; // Potential IndexOutOfRangeException
+        int value = numbers[index]; // IndexOutOfRangeException
 
-        Console.WriteLine("Value: " + value); // This line will not be executed
+        Console.WriteLine("Value: " + value); // Dette vil ikke blive brugt
         }
         catch (IndexOutOfRangeException)
         {
@@ -70,7 +70,12 @@ Det er forskellige typer man kan bruge i indkapsling, her er de man kan bruge
 * Protected internal
 
 ### Polymorfi 
-
+Gå [her til](https://github.com/NickDieni/HovedforlobViden/blob/main/Polyexample) for at se et eksempel på polymorfi. Resultatet af det stykke kode giver dette.
+```C#
+The animal makes a sound
+The pig says: wee wee
+The dog says: bow wow
+```
 
 ### Arv
 
