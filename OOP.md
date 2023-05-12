@@ -100,8 +100,9 @@ public class Motorcycle : Vehicle
 ```
 Så arver car og motorcycle fra vehickle sådan de osse har get set color og brand.
 
-## Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 
+## Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+Se den første målepind.
 
 ## Eleven kan implementere abstrakte klasser og metoder.
 
