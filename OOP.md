@@ -62,7 +62,12 @@ Her er et eksempel på hvordan man expection handling
 
 ## Eleven kan redegøre for OOP konceptet såsom indkapsling. polymorfi og arv.
 ### Indkapsling
-
+Det er forskellige typer man kan bruge i indkapsling, her er de man kan bruge
+* Public
+* Private
+* Protected
+* Internal
+* Protected internal
 
 ### Polymorfi 
 
