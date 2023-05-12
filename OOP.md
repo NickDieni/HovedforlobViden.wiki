@@ -78,6 +78,27 @@ The dog says: bow wow
 ```
 
 ### Arv
+når man laver arv så låner man ting fra andre klasser. Lige som her.
+```C#
+public class Vehicle
+{
+    public string Brand { get; set; }
+    public string Color { get; set; }
+
+}
+
+public class Car : Vehicle
+{
+
+}
+
+public class Motorcycle : Vehicle
+{
+
+}
+
+```
+Så arver car og motorcycle fra vehickle sådan de osse har get set color og brand.
 
 ## Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 
