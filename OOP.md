@@ -104,10 +104,20 @@ Så arver car og motorcycle fra vehickle sådan de osse har get set color og bra
 ## Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 Se den første målepind.
 
+
 ## Eleven kan implementere abstrakte klasser og metoder.
+### Abstrakte klasser
+Abstrakt klasse er en begrænset klasse, der ikke kan bruges til at oprette objekter, og for at få adgang til den skal den nedarves fra en anden klasse.
+
+### Abstrakte metoder
+Abstrakt metode kan kun bruges i en abstrakt klasse, og den har ikke en krop. Kroppen er leveret af den afledte klasse.
 
 
 ## Eleven kan skelne mellem override og overload af metoder.
+### Override 
+
+### Overload
+metode overloading gør at flere metoder have det samme navn med forskellige parametre
 
 
 ## Eleven kan begrunde valget af "access modifers"/virkefelter.
