@@ -115,7 +115,7 @@ Abstrakt metode kan kun bruges i en abstrakt klasse, og den har ikke en krop. Kr
 
 ## Eleven kan skelne mellem override og overload af metoder.
 ### Override 
-
+Metode overriding er den almindelige måde at implementere polymorfi på. Det er evnen til at omdefinere en funktion i mere end én form.
 ### Overload
 metode overloading gør at flere metoder have det samme navn med forskellige parametre, eksempel nedenfor.
 ```C#
