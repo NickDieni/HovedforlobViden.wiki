@@ -139,3 +139,13 @@ static void Main(string[] args)
 ```
 
 ## Eleven kan begrunde valget af "access modifers"/virkefelter.
+### Public
+Public kan tilgås fra ethvert sted i programmet.
+### Private
+Private kan kun tilgås inden for samme klasse eller struktur, hvor de er deklareret. De kan ikke tilgås udefra klassen eller strukturen.
+### Protected
+Protected kan tilgås inden for samme klasse eller struktur og dens afledte klasser. De er ikke tilgængelige udefra klassehierarkiet.
+### Internal
+Interal kan tilgås inden for samme assembly. En assembly er en kompileret enhed af kode, såsom en EXE-fil. Interne medlemmer er ikke tilgængelige fra andre assembly'er.
+### Protected internal
+Protected internal er en kombination af Procted og interal som gør at protected internal gør 2 access modifiers for sammen tid.
