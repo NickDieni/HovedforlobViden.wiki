@@ -19,9 +19,7 @@ Der findes mange forskellige typer af sikkerhedsfunktioner, her er et par stykke
 * enable secret pass-value
 
 ## At Implementere statisk routing mellem to routere på IPv4 og/eller IPv6.
+Ja det kan jeg godt, ved at konfigurere interface på de forskellige steder der skal sættes en ip
 
-
-## At konfigurere og idriftsætte en dynamisk routerprotokol
-
-
-## At konfigurere DHCP server på en router.
+## At konfigurere DHCP server på en router
+Ved brug af en server, hvor at man kan sætte den op til at tilgive ip'er ud til andre steder
