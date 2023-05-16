@@ -5,6 +5,8 @@ Ja det kan godt blive gjort
 ## At beregne hvilken vej trafikken vil tage igennem netværket, baseret på output fra routertabeller i IPv4 og/eller IPv6
 Med brug af "ping" kommandoen kan man finde ud af om der er forbindelse/trafik
 
+![image](https://github.com/NickDieni/HovedforlobViden/assets/111486419/d7fd3e6f-fffd-4d6e-b2c2-2e1e8d57136a)
+
 ## På baggrund af en subnet/wildcard maske at beregne et IP-range
 Ja det kan jeg godt, dog der findes osse værktøjer på google hvor at den kan hjælpe den.
 
