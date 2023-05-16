@@ -14,7 +14,9 @@ Ja det kan jeg godt, dog der findes osse værktøjer på google hvor at den kan 
 En switch i et netværk er en enhed, der bruges til at forbinde flere enheder sammen i et lokalt netværk. Formålet med en switch er at muliggøre kommunikation mellem de tilsluttede enheder ved at videregive data fra afsenderen til den relevante modtager.
 
 ## At konfigurere basale sikkerhedsfunktioner på en router/switch f.eks. SSH og passwords.
-
+Der findes mange forskellige typer af sikkerhedsfunktioner, her er et par stykker man kan bruge.
+* enable password pass-value
+* enable secret pass-value
 
 ## At Implementere statisk routing mellem to routere på IPv4 og/eller IPv6.
 
