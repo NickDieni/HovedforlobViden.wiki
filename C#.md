@@ -9,7 +9,7 @@ Inde på den samme hangman spil som jeg har lavet, kan der blive set at jeg brug
 
 ## Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
 ### Enkelt array
-Vi arrays til at opbevare data, som tal, tekst eller andre former for information. Og en enkelt-dimensionel array er som en kasse med kun én række af rum. Så vi kan kun opbevare ting i én retning.
+Vi bruger arrays til at opbevare data, som tal, tekst eller andre former for information. Og en enkelt-dimensionel array er som en kasse med kun én række af rum. Så vi kan kun opbevare ting i én retning.
 ```csharp
 int[] myArray = new int[5];
 ```
