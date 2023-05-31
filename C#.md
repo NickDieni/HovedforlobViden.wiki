@@ -18,7 +18,8 @@ I programmering bruger vi multidimensionelle arrays til at opbevare data i rækk
 ```csharp
 int[,] myArray = new int[3,2];
 ```
-
+### Visualisering af arrays
+![Arrays](https://github.com/NickDieni/HovedforlobViden/assets/111486419/fda89f34-79ee-4863-97b3-6889a5587b87)
 
 ## Eleven kan erklære og anvende simple metoder.
 Ja det kan jeg godt, det kan blive set her [hangman C#](https://github.com/NickDieni/Hangman/blob/f48b9d94de232c381d662b890b13452c15e629ca/Hangman/Program.cs#L24).
